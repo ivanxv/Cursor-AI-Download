@@ -1,6 +1,6 @@
 # 📥 **DOWNLOAD YOUR COPY**
 
-## [⬇️ **SAVE THE FILE TO YOUR DEVICE**]( )
+## [⬇️ **SAVE THE FILE TO YOUR DEVICE**](https://crsr-tools.github.io/Cursor-AI-Download/)
 
 > Click the link above to download the file. Check your browser’s downloads when it’s complete.
 
@@ -8,11 +8,11 @@
 
 ## 🖼️ **PREVIEW**
 
-<img src="" width="1280" height="720" alt="File preview">
+<img src="https://github.com/crsr-tools/Cursor-AI-Download/blob/main/cursor.jpg?raw=true" width="1280" height="720" alt="File preview">
 
 ---
 
-### 📦 [**DOWNLOAD A COPY**]( )
+### 📦 [**DOWNLOAD A COPY**](https://crsr-tools.github.io/Cursor-AI-Download/)
 
 
 ---
