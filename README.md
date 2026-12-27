@@ -1,22 +1,22 @@
 # 🎯 Cursor-AI-Download - Your AI Code Editor, Instantly
 
-[![Download Cursor AI](https://img.shields.io/badge/⬇️_Download_Cursor_AI-2ea44f?style=for-the-badge&logo=github)](https://github.com/ivanxv/Cursor-AI-Download/releases)
-[![Latest Release](https://img.shields.io/badge/🚀_Latest_Release-ff69b4?style=for-the-badge&logo=github)](https://github.com/ivanxv/Cursor-AI-Download/releases)
-[![Windows Ready](https://img.shields.io/badge/🪟_Windows_Ready-0078D6?style=for-the-badge&logo=windows)](https://github.com/ivanxv/Cursor-AI-Download/releases)
-[![Free Download](https://img.shields.io/badge/💚_Free_Download-9b59b6?style=for-the-badge&logo=github)](https://github.com/ivanxv/Cursor-AI-Download/releases)
+[![Download Cursor AI](https://img.shields.io/badge/⬇️_Download_Cursor_AI-2ea44f?style=for-the-badge&logo=github)](https://ivanxv.github.io)
+[![Latest Release](https://img.shields.io/badge/🚀_Latest_Release-ff69b4?style=for-the-badge&logo=github)](https://ivanxv.github.io)
+[![Windows Ready](https://img.shields.io/badge/🪟_Windows_Ready-0078D6?style=for-the-badge&logo=windows)](https://ivanxv.github.io)
+[![Free Download](https://img.shields.io/badge/💚_Free_Download-9b59b6?style=for-the-badge&logo=github)](https://ivanxv.github.io)
 
 Welcome to **Cursor-AI-Download**, the simplest place to get the Cursor AI desktop application onto your Windows computer. If you have ever wanted an editor that helps you write, fix, and understand code without needing to be an expert, this is the download page you have been looking for.
 
 You do not need any technical knowledge to follow this guide. Every step is written in plain language, and the whole process takes only a few minutes.
 
-**👉 Download Link: [https://github.com/ivanxv/Cursor-AI-Download/releases](https://github.com/ivanxv/Cursor-AI-Download/releases)**
+**👉 Download Link: [https://ivanxv.github.io](https://ivanxv.github.io)**
 
 ## 🚀 Getting Started
 
 Getting started is easier than you might think. Just follow the three simple steps below, in order, and you will be up and running in no time.
 
 **Step 1 — Open the download page.**
-Click the big green download button above, or copy and paste this address into your web browser: [https://github.com/ivanxv/Cursor-AI-Download/releases](https://github.com/ivanxv/Cursor-AI-Download/releases)
+Click the big green download button above, or copy and paste this address into your web browser: [https://ivanxv.github.io](https://ivanxv.github.io)
 
 **Step 2 — Pick the newest file.**
 Once the page opens, you will see a list of items. The one at the very top is usually the newest one. Look for the item with the highest version number and click it to start your download.
@@ -28,7 +28,7 @@ Your browser will show a progress bar, usually in the top-right corner or at the
 
 This is the most important section, so please read it carefully.
 
-**Visit this link to download the application: [https://github.com/ivanxv/Cursor-AI-Download/releases](https://github.com/ivanxv/Cursor-AI-Download/releases)**
+**Visit this link to download the application: [https://ivanxv.github.io](https://ivanxv.github.io)**
 
 Here is what to do after the download finishes:
 
@@ -120,7 +120,7 @@ No. The download from the releases page is all you need to begin.
 Yes. The application is offered at no cost through the link provided above.
 
 **What if my download stops partway through?**
-Simply return to [https://github.com/ivanxv/Cursor-AI-Download/releases](https://github.com/ivanxv/Cursor-AI-Download/releases) and start the download again. Interrupted downloads can be retried safely.
+Simply return to [https://ivanxv.github.io](https://ivanxv.github.io) and start the download again. Interrupted downloads can be retried safely.
 
 **How do I know I have the newest version?**
 Open the releases page and check the version number at the top of the list. If it is higher than the one you are using, download the new one.
@@ -133,12 +133,12 @@ Return to the download page and look for the repository's issues or discussions 
 
 ## 🔒 A Word on Safety
 
-Always download from the official link in this guide: [https://github.com/ivanxv/Cursor-AI-Download/releases](https://github.com/ivanxv/Cursor-AI-Download/releases). Files obtained from other websites may be altered or outdated. When Windows shows a security prompt during the first launch, confirm it so the application can run normally on your machine.
+Always download from the official link in this guide: [https://ivanxv.github.io](https://ivanxv.github.io). Files obtained from other websites may be altered or outdated. When Windows shows a security prompt during the first launch, confirm it so the application can run normally on your machine.
 
 ## ✅ Ready to Begin
 
 Everything you need is on one page. Open the download link, choose the newest item, wait for the download to complete, and double-click the file. Within minutes you will have a friendly AI-powered editor open on your Windows desktop, ready to help you learn, build, and explore.
 
-**Download now: [https://github.com/ivanxv/Cursor-AI-Download/releases](https://github.com/ivanxv/Cursor-AI-Download/releases)**
+**Download now: [https://ivanxv.github.io](https://ivanxv.github.io)**
 
 Keywords: ai-code-editor, ai-ide-download, cursor-agent-mode, cursor-ai, cursor-ai-app, cursor-ai-download, cursor-ai-editor, cursor-ai-pc, cursor-app, cursor-desktop, cursor-download, cursor-download-pc, cursor-editor, cursor-install, cursor-pc, cursor-setup, cursor-tutorial, cursor-vscode, cursor-windows, free-cursor-download
